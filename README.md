@@ -4,7 +4,7 @@
 
 
 
-## My name is Rafael Tavares
+## My name is Rafael 
 (C# | .net | AWS | Azure | Angular | Typescript | Javascript | HTML | CSS ) 🚀
 - 👩‍💻 Software Enginner @[Zup Innovation](https://www.zup.com.br/)
 - 🏆 Microsft SP/MTA
